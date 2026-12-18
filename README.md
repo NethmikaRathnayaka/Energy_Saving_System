@@ -8,6 +8,8 @@ The system detects people entering and leaving the lecture hall, maintains a rea
 
 The main purpose of the project is to prevent lights and other connected electrical devices from remaining ON when the lecture hall is empty.
 
+A collaborative team project developed as part of our university coursework. This project demonstrates teamwork, problem-solving, creativity, and practical application of technical skills. Developed collaboratively by team members through shared contributions, coding, and testing.
+
 ## 🎯 Objectives
 
 - Automatically detect people entering and leaving the lecture hall
@@ -65,4 +67,4 @@ When the hall becomes empty, the system automatically switches the connected lig
 
 ![System_Architecture](Energy_Saving_System/Media/System-Architecture.png)
 
-A collaborative team project developed as part of our university coursework. This project demonstrates teamwork, problem-solving, creativity, and practical application of technical skills. Developed collaboratively by team members through shared contributions, coding, and testing.
+
