@@ -64,4 +64,5 @@ When the hall becomes empty, the system automatically switches the connected lig
 ## 🔌 System Architecture
 
 ![System_Architecture](Energy_Saving_System/Media/System-Architecture.png)
-[🎥 Watch Project Demo](Energy_Saving_System/Media/intro.mp4)
+
+A collaborative team project developed as part of our university coursework. This project demonstrates teamwork, problem-solving, creativity, and practical application of technical skills. Developed collaboratively by team members through shared contributions, coding, and testing.
